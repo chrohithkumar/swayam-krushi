@@ -53,14 +53,20 @@ function AnimatedCounter({ end, suffix = "", text }) {
 export default function Home() {
   const [location] = useLocation();
 
+  // useEffect(() => {
+  //   const path = location.replace("/", "");
+  //   if (path) {
+  //     setTimeout(() => {
+  //       const el = document.getElementById(path);
+  //       if (el) el.scrollIntoView({ behavior: "smooth" });
+  //     }, 500);
+  //   } else {
+  //     window.scrollTo({ top: 0, behavior: "smooth" });
+  //   }
+  // }, [location]);
+
   useEffect(() => {
-    const path = location.replace("/", "");
-    if (path) {
-      setTimeout(() => {
-        const el = document.getElementById(path);
-        if (el) el.scrollIntoView({ behavior: "smooth" });
-      }, 500);
-    } else {
+    if (location === "/") {
       window.scrollTo({ top: 0, behavior: "smooth" });
     }
   }, [location]);
@@ -300,7 +306,15 @@ export default function Home() {
                     ))}
                   </div>
                   <div className="flex flex-wrap gap-4">
-                    <Button className="rounded-full bg-white text-[#050816] hover:bg-white/90 font-semibold">View Project</Button>
+                    <a href="https://bskwater.vercel.app/login"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      <Button className="rounded-full bg-white text-[#050816] hover:bg-white/90 font-semibold">
+                        View Project
+                      </Button>
+                    </a>
+                    {/* <Button className="rounded-full bg-white text-[#050816] hover:bg-white/90 font-semibold" >View Project</Button> */}
                     <Button variant="outline" className="rounded-full border-white/20 hover:bg-white/10 text-white">Read Case Study</Button>
                   </div>
                 </div>
