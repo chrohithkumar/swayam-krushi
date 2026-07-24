@@ -171,7 +171,7 @@ export default function Home() {
                 <span className="w-2 h-2 rounded-full bg-primary animate-pulse" />
                 <span className="text-sm font-semibold tracking-wider text-white/90 uppercase">Swayamkrushi Digital Solutions</span>
               </motion.div>
-              <motion.h1 variants={fadeInUp} className="text-5xl md:text-7xl lg:text-8xl font-bold leading-[1.1] tracking-tight">
+              <motion.h1 variants={fadeInUp} className="text-4xl md:text-7xl lg:text-8xl font-bold leading-[1.1] tracking-tight">
                 Transforming Ideas into <br className="hidden md:block" />
                 <span className="text-transparent bg-clip-text bg-gradient-to-r from-white via-white to-primary/80">Digital Success</span>
               </motion.h1>
